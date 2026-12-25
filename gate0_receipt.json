@@ -1,0 +1,13 @@
+{
+  "exit_code": 0,
+  "mem_limit": "2G",
+  "script": "verify.py",
+  "script_sha256": "4cd2b01873c6e7530a802c3f117e744727cf0a958a50e7f59cf422c9ccd363c6",
+  "status": "pass",
+  "stdout_bytes": 175,
+  "stdout_sha256": "73df029818e8b77b19ef188e2e270c59cd10eb7c933da0409316984f7900b25d",
+  "stdout_tail": "VERIFIED_OK N=1000000000 F=999999848000005777 wit=999999924 recs=34900214 plat={'start': 104715206, 'end': 104715649, 'length': 444} XOR=5d3205be707fa38c SUM=853a7fdd82d6fc5a\n",
+  "stdout_truncated": false,
+  "timeout_seconds": 10.0,
+  "wall_seconds": 0.046
+}

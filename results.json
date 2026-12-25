@@ -1,0 +1,58 @@
+{
+  "problem": 976,
+  "polynomial": "x^2 + 1",
+  "N": 1000000000,
+  "primes_eq_2_or_1mod4_up_to_N": 25423491,
+  "decade_endpoints": [
+    {"n": 10, "F": 101, "witness_m": 10, "records": 6},
+    {"n": 100, "F": 8837, "witness_m": 94, "records": 20},
+    {"n": 1000, "F": 972197, "witness_m": 986, "records": 113},
+    {"n": 10000, "F": 99800101, "witness_m": 9990, "records": 842},
+    {"n": 100000, "F": 9999200017, "witness_m": 99996, "records": 6657},
+    {"n": 1000000, "F": 999920001601, "witness_m": 999960, "records": 54111},
+    {"n": 10000000, "F": 99999200001601, "witness_m": 9999960, "records": 456363},
+    {"n": 100000000, "F": 9999993200001157, "witness_m": 99999966, "records": 3954182},
+    {"n": 1000000000, "F": 999999848000005777, "witness_m": 999999924, "records": 34900214}
+  ],
+  "longest_plateaus": {
+    "up_to_1e6": {"start": 840904, "end": 841115, "length": 212},
+    "up_to_1e8": {"start": 40517520, "end": 40517865, "length": 346},
+    "up_to_1e9": {"start": 104715206, "end": 104715649, "length": 444}
+  },
+  "sharp_decade_min_ratios": [
+    {"lo": 2, "hi": 9, "F": 41, "n": 9, "n_sq": 81, "witness_m": 9},
+    {"lo": 10, "hi": 100, "F": 677, "n": 35, "n_sq": 1225, "witness_m": 26},
+    {"lo": 100, "hi": 1000, "F": 8837, "n": 109, "n_sq": 11881, "witness_m": 94},
+    {"lo": 1000, "hi": 10000, "F": 1464101, "n": 1243, "n_sq": 1545049, "witness_m": 1210},
+    {"lo": 10000, "hi": 100000, "F": 108784901, "n": 10489, "n_sq": 110019121, "witness_m": 10430},
+    {"lo": 100000, "hi": 1000000, "F": 11878820101, "n": 109093, "n_sq": 11901282649, "witness_m": 108990},
+    {"lo": 1000000, "hi": 10000000, "F": 1041493727297, "n": 1020719, "n_sq": 1041867276961, "witness_m": 1020536},
+    {"lo": 10000000, "hi": 100000000, "F": 111862902228677, "n": 10576743, "n_sq": 111867492488049, "witness_m": 10576526},
+    {"lo": 100000000, "hi": 1000000000, "F": 10965274367622437, "n": 104715649, "n_sq": 10965367145491201, "witness_m": 104715206}
+  ],
+  "dual_verification": {
+    "engine_a": {
+      "method": "Odd-only sieve + Tonelli-Shanks ascending + rolling bucket sieve (2 halves, SEG=2^19)",
+      "N": 1000000000,
+      "F_N": 999999848000005777,
+      "witness_N": 999999924,
+      "records_N": 34900214,
+      "plateau_N": [104715206, 104715649, 444],
+      "splitmix64_xor": "5d3205be707fa38c",
+      "splitmix64_sum": "853a7fdd82d6fc5a",
+      "wall_seconds": 26.314
+    },
+    "engine_b": {
+      "method": "Segmented prime sieve + descending root finder + 4 reverse quarter-ranges (SEG=2^20) + 165049 MR cofactor spot checks",
+      "N": 1000000000,
+      "F_N": 999999848000005777,
+      "witness_N": 999999924,
+      "records_N": 34900214,
+      "plateau_N": [104715206, 104715649, 444],
+      "splitmix64_xor": "5d3205be707fa38c",
+      "splitmix64_sum": "853a7fdd82d6fc5a",
+      "mr_cofactor_spot_checks": 165049,
+      "wall_seconds": 36.965
+    }
+  }
+}
